@@ -1,4 +1,4 @@
-# OTEL → opentelemetry-collector.observability (dev-k8s)
+# OTEL → opentelemetry-collector.observability → Elastic APM + Instana (dev-k8s)
 gateway:
   env:
     OTEL_EXPORTER_OTLP_ENDPOINT: "http://opentelemetry-collector.observability.svc.cluster.local:4317"
